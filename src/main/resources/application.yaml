@@ -1,3 +1,12 @@
 spring:
   application:
     name: nubank
+  datasource:
+    url: jdbc:postgresql://postgres:5432/desafio-nubank
+    username: admin
+    password: admin
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
